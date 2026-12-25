@@ -1,0 +1,5 @@
+site_code,phase,example_day,meals_served,avoidable_kg,coverage_status,notes
+DEMO-CANTEEN,baseline,1,100,10,complete,Fictional example
+DEMO-CANTEEN,baseline,2,100,10,complete,Fictional example
+DEMO-CANTEEN,follow-up,1,90,6.3,complete,Fictional example
+DEMO-CANTEEN,follow-up,2,90,7.2,complete,Fictional example
